@@ -18,7 +18,7 @@ Select a project to run it. **View source** shows the original file from the pub
 | Project | What runs here |
 | --- | --- |
 | [Julia Set](https://github.com/AtharvaK123/JuliaSet) | The Java renderer runs in a web worker. Change the parameters and save a PNG. |
-| [Elsewhere](https://github.com/AtharvaK123/elsewhere) | The [live Three.js app](https://atharvak123.github.io/elsewhere/) opens inside the page. It needs a network connection and WebGL. The source viewer shows a pinned copy of `src/app.js` that can differ from later deployments. |
+| [Elsewhere](https://github.com/AtharvaK123/elsewhere) | The [live Three.js app](https://atharvak123.github.io/elsewhere/) opens inside the page. It needs a network connection and WebGL. The source viewer shows pinned copies of the app, map builder, shaders, interiors and weather code. These can differ from later deployments. |
 | [2D / 3D Maze](https://github.com/AtharvaK123/2D3DMaze) | The Java movement and rendering code uses the original map. Use the arrows or on-screen controls to navigate. |
 | [Minesweeper](https://github.com/AtharvaK123/MineSweeper) | The Java game handles board generation, clicks, flags, timing and results. The tiles use the original PNGs. |
 

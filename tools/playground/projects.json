@@ -33,9 +33,17 @@
     }
   },
   "elsewhere": {
-    "commit": "8b070baf667cffe7d2c3ac78859bdb25afdf4cee",
+    "commit": "dc95ec9ff0b0bb5df869abf6818006998c3693b3",
     "files": {
-      "src/app.js": "9faa2cf43a920eea1edb4cc085b95f6b2540a2bb"
+      "src/app.js": "57e248771ebb6e3f1cb33f7413e518276095bbdb",
+      "src/blocks.js": "f8c27b74a54e47f74158b206be038810c15b4fac",
+      "src/chunk-builder.js": "870797cf43ef538508c1475464838e52d6a4b67e",
+      "src/world.js": "df2104ceea739a6f234a92a7adc4726576748796",
+      "src/layers.js": "3dbb9bf94e206026ae0d9fee0472e9d72a416714",
+      "src/materials.js": "67d8f75601ab48f152a5b04f8ae4debda8334b60",
+      "src/climate.js": "5ba682eb603baf3819c3acb4cb9a2608ed1e90c3",
+      "src/interiors.js": "55c9ac000f1974008201e6ba002e99b2156964a5",
+      "src/facades.js": "15069f2adc04d9ee067cf078fb2ef1d0b0fb366a"
     }
   }
 }
