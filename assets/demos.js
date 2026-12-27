@@ -8,7 +8,7 @@ const file = $('#file');
 const choices = [...document.querySelectorAll('[data-app]')];
 const apps = {
   julia: ['JuliaSet', 'b0e2d4f35c0b3324b64cadc8d958112e4ce34dd2', ['JuliaSets.java']],
-  elsewhere: ['elsewhere', 'dc95ec9ff0b0bb5df869abf6818006998c3693b3', ['src/app.js', 'src/blocks.js', 'src/chunk-builder.js', 'src/world.js', 'src/layers.js', 'src/materials.js', 'src/climate.js', 'src/interiors.js', 'src/facades.js']],
+  elsewhere: ['elsewhere', '97a5fdbc30b269c05b8a3d6c4296fdef10b18d21', ['src/app.js', 'src/visibility.js', 'src/chunks.js', 'src/blocks.js', 'src/chunk-builder.js', 'src/world.js', 'src/layers.js', 'src/materials.js', 'src/climate.js', 'src/interiors.js', 'src/facades.js']],
   maze: ['2D3DMaze', '54c500379c1273115e41d5f7dac4bd2206e2dc5b', ['MazeProject.java','MazeProject.txt']],
   mines: ['MineSweeper', '577373178ddabb19930f23aa2d5e3f3e1a032133', ['MineSweeper.java']]
 };

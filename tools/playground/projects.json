@@ -33,15 +33,17 @@
     }
   },
   "elsewhere": {
-    "commit": "dc95ec9ff0b0bb5df869abf6818006998c3693b3",
+    "commit": "97a5fdbc30b269c05b8a3d6c4296fdef10b18d21",
     "files": {
-      "src/app.js": "57e248771ebb6e3f1cb33f7413e518276095bbdb",
+      "src/app.js": "e5ef8749a4466cb78b7c808178d797cda58c859b",
+      "src/visibility.js": "e255307f1e264495f63d51e68ac28a08ddef563a",
+      "src/chunks.js": "476e3340382428175963dcfadd0cce9fdbe6b27f",
       "src/blocks.js": "f8c27b74a54e47f74158b206be038810c15b4fac",
       "src/chunk-builder.js": "870797cf43ef538508c1475464838e52d6a4b67e",
-      "src/world.js": "df2104ceea739a6f234a92a7adc4726576748796",
-      "src/layers.js": "3dbb9bf94e206026ae0d9fee0472e9d72a416714",
+      "src/world.js": "774c60f6b77e3503979685ad3a4ce8c6365252e0",
+      "src/layers.js": "d51a743bbf12e9fe01450e4756110706dc53da84",
       "src/materials.js": "67d8f75601ab48f152a5b04f8ae4debda8334b60",
-      "src/climate.js": "5ba682eb603baf3819c3acb4cb9a2608ed1e90c3",
+      "src/climate.js": "5cad8c8a8d0b8a2c05a00250f5634a529a801108",
       "src/interiors.js": "55c9ac000f1974008201e6ba002e99b2156964a5",
       "src/facades.js": "15069f2adc04d9ee067cf078fb2ef1d0b0fb366a"
     }
