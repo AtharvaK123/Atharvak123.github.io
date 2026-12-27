@@ -1,0 +1,41 @@
+{
+  "MineSweeper": {
+    "commit": "577373178ddabb19930f23aa2d5e3f3e1a032133",
+    "files": {
+      "1.png": "747514ff0d9a3bce9d9c086769392848acb009d2",
+      "2.png": "2f339cfe9158fe24e14c9c9bf173a9f70aae5ce8",
+      "3.png": "924c0b43294698bbf9c5bcaa41186c130130d7d8",
+      "4.png": "5bd0e58fd2820b141ce76df5d9632ea086fdf474",
+      "5.png": "7edbd4689b82bbd7a0395742860e9bde19150f2f",
+      "6.png": "29071a92c1af95bd6fcd17ce235cebd7ffb6e3d7",
+      "7.png": "2904c3445a45b5d397d286c02cce5f7150e98076",
+      "8.png": "0717b5ba72934c55728f5a45ad2576d0aad9d982",
+      "MineSweeper.java": "6cf6b89e33fedfc5acee45a6a1bf57c782b499d0",
+      "dead0.png": "a4ae12cfb52c396e7aec1d04e1ea693ff901699a",
+      "flag0.png": "ce5e7d8aab099b56654d40e339989bfba2682ff1",
+      "mine0.png": "7aeed1f8185b72a325b5f22b9dd98f8da8533f88",
+      "smile0.png": "92cb91fb043528b60536c298beaa2b680887041f",
+      "wait0.png": "cd768b418e9338d32309c4f8bd1ef01652e83f04",
+      "win0.png": "d87ca429fe206cbfb6541121f02e32cd6ce57c35"
+    }
+  },
+  "2D3DMaze": {
+    "commit": "54c500379c1273115e41d5f7dac4bd2206e2dc5b",
+    "files": {
+      "MazeProject.java": "57c7d2920a2f90ecf9f3985710393cfd46027e25",
+      "MazeProject.txt": "3a087a9b3391372567848c4754bb0ecd58a7b348"
+    }
+  },
+  "JuliaSet": {
+    "commit": "b0e2d4f35c0b3324b64cadc8d958112e4ce34dd2",
+    "files": {
+      "JuliaSets.java": "dbaa3e4cc9679c78dbecd96ac5b6b16ba98abd26"
+    }
+  },
+  "elsewhere": {
+    "commit": "8b070baf667cffe7d2c3ac78859bdb25afdf4cee",
+    "files": {
+      "src/app.js": "9faa2cf43a920eea1edb4cc085b95f6b2540a2bb"
+    }
+  }
+}

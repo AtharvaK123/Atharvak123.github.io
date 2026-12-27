@@ -6,6 +6,7 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const home = document.querySelector('.intro');
   const projects = document.querySelector('#projects');
+  const playground = document.querySelector('#playground');
   const about = document.querySelector('#about');
   const archives = document.querySelector('#archives');
   const covers = [...document.querySelectorAll('.cover')];
@@ -43,7 +44,7 @@
     header.classList.toggle('scrolled',scrollY>4);
     if(!home) return;
     const vh=innerHeight, y=scrollY;
-    const current=[home,projects,about,archives].reduce((id,section,i)=>
+    const current=[home,projects,playground,about,archives].reduce((id,section,i)=>
       section.getBoundingClientRect().top < vh*.38 ? i : id,0);
     links.forEach((a,i)=>{
       if(i===current) a.setAttribute('aria-current','location');

@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#faf7ed">
   <title>Atharva Kadam — Data Science &amp; Software Engineering</title>
-  <meta name="description" content="I'm Atharva Kadam, a Data Science student at Rutgers University. Explore my software projects, try interactive demos and read my blogs.">
+  <meta name="description" content="I'm Atharva Kadam, a Data Science student at Rutgers University. Explore my software projects, run my code and read my blogs.">
   <meta property="og:title" content="Atharva Kadam — Data Science &amp; Software Engineering">
-  <meta property="og:description" content="I'm Atharva Kadam, a Data Science student at Rutgers University. Explore my software projects, try interactive demos and read my blogs.">
+  <meta property="og:description" content="I'm Atharva Kadam, a Data Science student at Rutgers University. Explore my software projects, run my code and read my blogs.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://atharvak123.github.io/">
   <link rel="canonical" href="https://atharvak123.github.io/">
@@ -16,7 +16,7 @@
   <link rel="stylesheet" href="./assets/site.css">
   <script defer src="./assets/site.js"></script>
   <script defer src="./assets/studio.js"></script>
-  <script defer src="./assets/demos.js"></script>
+  <script type="module" src="./assets/demos.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -26,6 +26,7 @@
       <nav aria-label="Main" id="navigation">
         <a href="#hero" aria-current="page">Home</a>
         <a href="#projects">Projects</a>
+        <a href="#playground">Playground</a>
         <a href="#about">About</a>
         <a href="./blogs/">Blogs</a>
       </nav>
@@ -73,7 +74,7 @@
           <span class="mono">JavaScript · Three.js</span>
           <h3><a href="https://github.com/AtharvaK123/elsewhere" class="" rel="noopener noreferrer" target="_blank">Elsewhere <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
           <p>Explore a neighborhood in 3D as buildings and streets load from open map data.</p>
-          <a href="https://github.com/AtharvaK123/elsewhere/blob/main/PROJECT_OVERVIEW.md" class="text-link" rel="noopener noreferrer" target="_blank">Project overview <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+          <button class="demo-link" data-demo="elsewhere" aria-controls="runtime" hidden><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 15 9-15 9z" fill="currentColor"/></svg>Run in playground</button>
         </article>
         <article class="project">
           <a class="cover" href="https://github.com/AtharvaK123/JuliaSet" aria-label="View Julia Set on GitHub" rel="noopener noreferrer" target="_blank">
@@ -82,7 +83,7 @@
           <span class="mono">Java · Swing</span>
           <h3><a href="https://github.com/AtharvaK123/JuliaSet" class="" rel="noopener noreferrer" target="_blank">Julia Set <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
           <p>Change one complex number and watch a fractal rearrange itself. Try it right here.</p>
-          <button class="demo-link" data-demo="julia" aria-haspopup="dialog" hidden><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 15 9-15 9z" fill="currentColor"/></svg>Try the demo</button>
+          <button class="demo-link" data-demo="julia" aria-controls="runtime" hidden><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 15 9-15 9z" fill="currentColor"/></svg>Run in playground</button>
         </article>
         <article class="project">
           <a class="cover" href="https://github.com/AtharvaK123/SmartCamera" aria-label="View SmartCamera on GitHub" rel="noopener noreferrer" target="_blank">
@@ -90,30 +91,81 @@
           </a>
           <span class="mono">Kotlin · Node.js</span>
           <h3><a href="https://github.com/AtharvaK123/SmartCamera" class="" rel="noopener noreferrer" target="_blank">SmartCamera <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
-          <p>An Android and web prototype that turns camera signals into a personal wellness dashboard.</p>
+          <p>I co-developed this Android and web app for camera-based wellness tracking and meal analysis.</p>
           <a href="https://github.com/AtharvaK123/SmartCamera/blob/main/PROJECT_OVERVIEW.md" class="text-link" rel="noopener noreferrer" target="_blank">Project overview <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
         </article>
       </div>
-      <div class="play-bar" id="playground" hidden>
-        <h3><svg viewBox="0 0 40 40" class="burst" aria-hidden="true"><path stroke="currentColor" stroke-width="7.2" d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6"/></svg> Playground</h3>
-        <div><button class="demo-link" data-demo="mines" aria-haspopup="dialog" hidden><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 15 9-15 9z" fill="currentColor"/></svg>Minesweeper</button><button class="demo-link" data-demo="budget" aria-haspopup="dialog" hidden><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 15 9-15 9z" fill="currentColor"/></svg>Budget Tracker</button><button class="demo-link" data-demo="trail" aria-haspopup="dialog" hidden><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 15 9-15 9z" fill="currentColor"/></svg>Particle field</button><button class="demo-link" data-demo="shell" aria-haspopup="dialog" hidden><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 15 9-15 9z" fill="currentColor"/></svg>Terminal</button></div>
-      </div>
     </section>
+
+    <section class="wrap block" id="playground">
+      <div class="section-title">
+        <h2>Playground<span class="period">.</span></h2>
+        <p>Run a project or take a look at the code.</p>
+      </div>
+      <div class="lab">
+        <div class="switcher" role="group" aria-label="Choose a project">
+          <button data-app="julia" aria-pressed="true"><span class="swatch"></span>Julia Set</button>
+          <button data-app="elsewhere" aria-pressed="false"><span class="swatch"></span>Elsewhere</button>
+          <button data-app="maze" aria-pressed="false"><span class="swatch"></span>2D / 3D Maze</button>
+          <button data-app="mines" aria-pressed="false"><span class="swatch"></span>Minesweeper</button>
+        </div>
+        <div id="runtime" aria-label="Running project">
+          <p class="loading" role="status">Loading the playground…</p>
+        </div>
+        <div id="code-panel" hidden>
+          <div class="file-line"><label for="file">Original file</label><select id="file"></select></div>
+          <pre tabindex="0" aria-label="GitHub source code"><code></code></pre>
+        </div>
+        <div class="lab-foot">
+          <button id="view-code" aria-controls="code-panel" aria-expanded="false"><span aria-hidden="true">&lt;/&gt;</span> <b>View source</b></button>
+          <span class="runtime-note">Java · Browser build</span>
+          <a id="source" target="_blank" rel="noopener noreferrer" href="https://github.com/AtharvaK123/JuliaSet/blob/main/JuliaSets.java">GitHub <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        </div>
+      </div>
+      <noscript>Enable JavaScript to run these projects. <a class="text-link" href="https://github.com/AtharvaK123?tab=repositories">Explore my public repositories</a></noscript>
+    </section>
+
     <section id="about">
-      <div class="wrap block about-layout">
-        <div>
-          <h2>About me<span class="period">.</span></h2>
-          <p>I’m Atharva. When I catch myself asking <em>“How hard could it be to make that?”</em> I usually end up writing code.</p>
-          <p>That’s how I ended up exploring everything from fractals in Java to streets you can walk through in a browser. I’m especially interested in machine learning and ways to make data easier to see and understand.</p>
-          <p>I’ve also taught kids to code. Few things test how well you understand a concept like a nine-year-old asking “but why?”</p>
+      <div class="wrap block">
+        <div class="about-layout">
+          <div>
+            <h2>About me<span class="period">.</span></h2>
+            <p>I’m Atharva, a Data Science student at Rutgers. I like projects where a small change in the code makes a big difference on screen. In my Julia Set visualizer, moving a single slider can turn a spiral into a cloud of dots.</p>
+            <p>I teach kids to code at Code Ninjas. One of my favorite ways to explain an idea is to let someone change a value and see what happens. That’s why I put the code and the controls in the same playground.</p>
+            <p>I’m looking for data science and software engineering internships. I’m especially interested in machine learning, visualization and geospatial data.</p>
+          </div>
+          <div id="journey">
+            <div><span class="mono">Education · Expected May 2029</span><h3>Rutgers University</h3><p>B.S. in Data Science, minor in Business Administration · New Brunswick, NJ</p></div>
+            <div><span class="mono">Experience · Since 2024</span><h3>Coding instructor</h3><p>I’ve taught programming at Code Ninjas in Kendall Park and Robbinsville and helped maintain the competition dashboard used by the Robbinsville team.</p></div>
+            <div><span class="mono">Beyond the classroom</span><h3>What I’m building</h3><p>I co-developed SmartCamera’s Android and web app. I’m also experimenting with wake words and clap detection for my desktop assistant, Minion AI.</p></div>
+          </div>
         </div>
-        <div id="journey">
-          <div><span class="mono">Education · Class of 2029</span><h3>Rutgers University</h3><p>B.S. in Data Science, minor in Business Administration · New Brunswick, NJ</p></div>
-          <div><span class="mono">Teaching · Since 2024</span><h3>Code Ninjas</h3><p>Coding instruction in Kendall Park and Robbinsville, plus work on the dojo’s competition dashboard.</p></div>
-          <div><span class="mono">In progress</span><h3>Minion AI</h3><p>A desktop assistant that listens for a wake word or a clap.</p></div>
+        <div class="qualifications">
+          <div class="study">
+            <h3><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9.3 4.1 5.3 3.6 2 4.4v15c3.3-.8 7.3-.3 10 1.6 2.7-1.9 6.7-2.4 10-1.6v-15C18.7 3.6 14.7 4.1 12 6Zm0 0v15"/></svg> Selected coursework</h3>
+            <dl>
+              <div><dt>Computer science</dt><dd>Introduction to Computer Science and Data Structures. Java, algorithm analysis, trees, hash tables and graphs.</dd></div>
+              <div><dt>Statistics for Business</dt><dd>Probability distributions, sampling, confidence intervals and hypothesis testing.</dd></div>
+              <div><dt>Calculus I &amp; II</dt><dd>Differentiation, integration, sequences and series.</dd></div>
+              <div><dt>Public Speaking</dt><dd>Organizing ideas and presenting them to an audience.</dd></div>
+            </dl>
+          </div>
+          <div class="toolbox">
+            <h3><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 6 6 6-6 6m9 0h7"/></svg> Technical skills</h3>
+            <dl>
+              <div><dt>Programming</dt><dd>Python, Java, SQL, JavaScript, Kotlin, C++, C#, HTML and CSS</dd></div>
+              <div><dt>Data &amp; visualization</dt><dd>PyTorch, statistical inference, geospatial data processing, Three.js and data visualization</dd></div>
+              <div><dt>Tools &amp; databases</dt><dd>Git, PostgreSQL, Firestore, Supabase, Node.js and REST APIs</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="more-about">
+          <div><span class="mono">Certifications</span><p><strong>IBM SkillsBuild · AI Literacy</strong> <span class="earned">Completed</span></p></div>
+          <div><span class="mono">Languages</span><p>English, Marathi and Hindi</p></div>
         </div>
       </div>
     </section>
+
     <section id="archives" class="wrap block">
       <div class="section-title">
         <h2>Blogs<span class="period">.</span></h2>
@@ -123,11 +175,6 @@
       <a class="story-link" href="./blogs/books-and-games/"><span class="mono">August 24, 2019</span><h3>Books and Games</h3><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
       <a class="story-link" href="./blogs/niagara-falls/"><span class="mono">August 9, 2019</span><h3>Niagara Falls</h3><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
     </section>
-    <dialog id="demo" aria-labelledby="demo-title">
-      <div class="demo-head"><h3 id="demo-title"></h3><button type="button" id="close" aria-label="Close demo"><svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div>
-      <div id="demo-body"></div>
-      <a href="https://github.com/AtharvaK123" class="text-link" id="source" target="_blank" rel="noopener noreferrer">View project on GitHub <svg class="icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
-    </dialog>
   </main>
 
   <footer id="contact">
